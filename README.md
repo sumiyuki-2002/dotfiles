@@ -3,8 +3,8 @@
 git clone https://github.com/sumiyuki-2002/dotfiles.git "$HOME/.dotfiles" &&
   cd "$HOME/.dotfiles" &&
   /opt/homebrew/bin/brew bundle --file=Brewfile &&
-  mkdir -p "$HOME/.config/git" "$HOME/Library/Application Support/Code/User" &&
-  ln -s "$PWD/gitconfig" "$HOME/.config/git/config" &&
+  mkdir -p "$HOME/Library/Application Support/Code/User" &&
+  git config --file "$HOME/.gitconfig" --add include.path '~/.dotfiles/gitconfig' &&
   ln -s "$PWD/starship.toml" "$HOME/.config/starship.toml" &&
   ln -s "$PWD/zshrc" "$HOME/.zshrc" &&
   ln -s "$PWD/vscode-settings.json" "$HOME/Library/Application Support/Code/User/settings.json"
