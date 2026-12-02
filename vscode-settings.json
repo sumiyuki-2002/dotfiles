@@ -1,0 +1,20 @@
+{
+    "window.commandCenter": false,
+    "window.density.layout": "compact",
+    "workbench.activityBar.compact": true,
+    "workbench.activityBar.location": "top",
+    "workbench.statusBar.visible": false,
+    "workbench.startupEditor": "none",
+    "editor.minimap.enabled": false,
+    "editor.stickyScroll.enabled": false,
+    "terminal.integrated.stickyScroll.enabled": false,
+    "github.copilot.nextEditSuggestions.enabled": false,
+    "github.copilot.enable": {
+        "*": false
+    },
+    "chat.viewSessions.orientation": "stacked",
+    "[rust]": {
+        "editor.defaultFormatter": "rust-lang.rust-analyzer",
+        "editor.formatOnSave": true
+    }
+}

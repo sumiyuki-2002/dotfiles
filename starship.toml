@@ -1,0 +1,12 @@
+format = '$directory$git_branch$git_status$character'
+add_newline = false
+[directory]
+format = '[$path]($style) '
+[git_branch]
+format = '[$branch]($style) '
+[git_status]
+format = '([$all_status$ahead_behind]($style) )'
+style = 'yellow'
+[character]
+success_symbol = '[>](green)'
+error_symbol = '[>](red)'
